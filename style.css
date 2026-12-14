@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Display:ital,wght@1,700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #000000 url("https://images6.alphacoders.com/805/805183.jpg") center / cover no-repeat;
+  min-height: 100vh;
+  margin: 0;
+  padding: clamp(16px, 6vw, 64px);
+  font: italic 700 16px 'Noto Sans Display', sans-serif;
+}
+
+.container {
+  background: rgba(0, 0, 0, 0.85);
+  margin: 0 auto;
+  color: #D4D4D4;
+  max-width: 728px;
+  border-radius: 20px;
+  box-shadow: 6px 6px 6px #16A897;
+  padding: clamp(24px, 6vw, 64px);
+}
+
+.perfil {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.perfil-foto {
+  border-radius: 50%;
+  width: clamp(96px, 25vw, 160px);
+  height: auto;
+}
+
+.titulo {
+  flex: 1 1 200px;
+}
+
+.titulo h1 {
+  font-size: 36px;
+  margin: 0 0 8px;
+}
+
+.titulo p {
+  font-size: 24px;
+  margin: 0;
+}
+
+h2 {
+  font-size: 20px;
+  margin: 0 0 16px;
+}
+
+.projetos {
+  background: rgba(38, 38, 38, 0.85);
+  margin: 32px 0;
+  border-radius: 20px;
+  padding: 32px;
+}
+
+.projetos ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.projetos a {
+  display: inline-block;
+  padding: 6px 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+  color: #16A897;
+}
+
+.redes-sociais a {
+  display: inline-block;
+  margin-right: 12px;
+}
+
+.redes-sociais svg {
+  display: block;
+  width: 40px;
+  height: 40px;
+  fill: currentColor;
+}
