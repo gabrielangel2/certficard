@@ -15,6 +15,7 @@ body {
 .container {
   background: rgba(0, 0, 0, 0.85);
   color: #D4D4D4;
+  margin: 0 auto;
   max-width: 728px;
   border-radius: 20px;
   box-shadow: 6px 6px 6px #16A897;
